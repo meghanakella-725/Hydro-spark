@@ -1,0 +1,82 @@
+/* Import modern, clean fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0077b6, #00b4d8, #90e0ef);
+}
+
+.home-container {
+  min-height: 100vh;          /* take full screen height */
+  width: 100%;                /* take full width */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  text-align: center;
+  color: #023e8a;
+}
+
+.home-title {
+  font-size: 4rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #03045e;
+}
+
+.home-subtitle {
+  font-size: 1.3rem;
+  color: #023e8a;
+  margin-bottom: 60px;
+  max-width: 800px; /* optional, so text doesn’t stretch too wide */
+}
+
+.rain-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 50px;
+  width: 80%;          /* now wider */
+  max-width: 1000px;   /* large but still centered */
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.rain-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.rain-card-title {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #0077b6; /* strong aqua blue */
+}
+
+.rain-card-description {
+  font-size: 1rem;
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.rain-button {
+  background: linear-gradient(90deg, #0077b6, #00b4d8);
+  border: none;
+  padding: 14px 30px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 30px;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.rain-button:hover {
+  background: linear-gradient(90deg, #00b4d8, #0077b6);
+}
